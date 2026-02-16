@@ -1,0 +1,120 @@
+:root {
+  font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+  color: #111827;
+  background: #f5f6fa;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+.container {
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+.tab-list {
+  display: grid;
+  gap: 8px;
+  margin: 18px 0;
+}
+
+.tab-button {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border: 1px solid #cfd4dc;
+  border-radius: 8px;
+  background: white;
+  padding: 10px 12px;
+  cursor: pointer;
+}
+
+.tab-button.active {
+  border-color: #4f46e5;
+  box-shadow: 0 0 0 2px rgba(79, 70, 229, 0.1);
+}
+
+.tab-meta {
+  display: inline-flex;
+  gap: 8px;
+  color: #374151;
+}
+
+.tab-panel {
+  background: white;
+  border: 1px solid #cfd4dc;
+  border-radius: 8px;
+  padding: 16px;
+  display: grid;
+  gap: 12px;
+}
+
+label {
+  display: grid;
+  gap: 4px;
+  font-weight: 600;
+}
+
+input,
+select {
+  width: 100%;
+  padding: 8px 10px;
+  border: 1px solid #ced3db;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.checkbox-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.checkbox-row input {
+  width: auto;
+}
+
+.actions-row {
+  display: flex;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+button {
+  border: 1px solid #cfd4dc;
+  background: white;
+  border-radius: 6px;
+  padding: 8px 10px;
+  cursor: pointer;
+}
+
+.error-list {
+  margin: 0;
+  padding-left: 18px;
+  color: #b91c1c;
+}
+
+.review-error-group {
+  border: 1px dashed #d1d5db;
+  border-radius: 6px;
+  padding: 10px;
+}
+
+pre {
+  border: 1px solid #e5e7eb;
+  border-radius: 6px;
+  padding: 10px;
+  overflow: auto;
+  background: #f9fafb;
+}
+
+.submit-error {
+  color: #b91c1c;
+  margin-top: 10px;
+}
